@@ -64,7 +64,7 @@
         <!-- annotations & processors -->
         <modernizer.version>3.5.0</modernizer.version>
 
-        <heylogs.version>0.19.1</heylogs.version>
+        <heylogs.version>0.20.0</heylogs.version>
     </properties>
 
     <dependencyManagement>
