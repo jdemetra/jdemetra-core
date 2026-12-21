@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: ⚙️ Checkout and Setup Maven
-        uses: s4u/setup-maven-action@v1.22.0
+        uses: s4u/setup-maven-action@v1.23.0
         with:
           checkout-submodules: true
           checkout-fetch-depth: 0
@@ -36,7 +36,7 @@ jobs:
 
     steps:
       - name: ⚙️ Checkout and Setup Maven
-        uses: s4u/setup-maven-action@v1.22.0
+        uses: s4u/setup-maven-action@v1.23.0
         with:
           checkout-submodules: true
           checkout-fetch-depth: 0
@@ -78,7 +78,7 @@ jobs:
 
     steps:
       - name: ⚙️ Checkout and Setup Maven
-        uses: s4u/setup-maven-action@v1.22.0
+        uses: s4u/setup-maven-action@v1.23.0
         with:
           checkout-submodules: true
           checkout-fetch-depth: 0
@@ -142,7 +142,7 @@ jobs:
 
     steps:
       - name: ⚙️ Checkout and Setup Maven
-        uses: s4u/setup-maven-action@v1.22.0
+        uses: s4u/setup-maven-action@v1.23.0
         with:
           checkout-submodules: true
           checkout-fetch-depth: 0
